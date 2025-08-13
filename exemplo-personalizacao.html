@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplos de Personalização - PetShop Amigo Fiel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .gradient-example {
+            height: 100px;
+            border-radius: 12px;
+            margin: 10px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-8">
+    <div class="max-w-6xl mx-auto">
+        <h1 class="text-4xl font-bold text-center text-gray-800 mb-8">
+            🎨 Exemplos de Personalização de Cores
+        </h1>
+        
+        <div class="bg-white rounded-2xl shadow-lg p-8 mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6">🌈 Esquemas de Cores Sugeridos</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Esquema 1: Rosa/Roxo (Padrão) -->
+                <div class="border rounded-lg p-4">
+                    <h3 class="font-bold text-lg mb-3">Esquema 1: Rosa/Roxo</h3>
+                    <div class="gradient-example bg-gradient-to-r from-pink-400 to-purple-500">
+                        from-pink-400 to-purple-500
+                    </div>
+                    <div class="gradient-example bg-gradient-to-r from-pink-500 to-purple-600">
+                        from-pink-500 to-purple-600
+                    </div>
+                    <p class="text-sm text-gray-600 mt-2">Cores principais do tema atual</p>
+                </div>
+                
+                <!-- Esquema 2: Azul/Ciano -->
+                <div class="border rounded-lg p-4">
+                    <h3 class="font-bold text-lg mb-3">Esquema 2: Azul/Ciano</h3>
+                    <div class="gradient-example bg-gradient-to-r from-blue-400 to-cyan-500">
+                        from-blue-400 to-cyan-500
+                    </div>
+                    <div class="gradient-example bg-gradient-to-r from-blue-500 to-cyan-600">
+                        from-blue-500 to-cyan-600
+                    </div>
+                    <p class="text-sm text-gray-600 mt-2">Tema azul profissional</p>
+                </div>
+                
+                <!-- Esquema 3: Verde/Esmeralda -->
+                <div class="border rounded-lg p-4">
+                    <h3 class="font-bold text-lg mb-3">Esquema 3: Verde/Esmeralda</h3>
+                    <div class="gradient-example bg-gradient-to-r from-green-400 to-emerald-500">
+                        from-green-400 to-emerald-500
+                    </div>
+                    <div class="gradient-example bg-gradient-to-r from-green-500 to-emerald-600">
+                        from-green-500 to-emerald-600
+                    </div>
+                    <p class="text-sm text-gray-600 mt-2">Tema verde natureza</p>
+                </div>
+                
+                <!-- Esquema 4: Laranja/Amarelo -->
+                <div class="border rounded-lg p-4">
+                    <h3 class="font-bold text-lg mb-3">Esquema 4: Laranja/Amarelo</h3>
+                    <div class="gradient-example bg-gradient-to-r from-orange-400 to-yellow-500">
+                        from-orange-400 to-yellow-500
+                    </div>
+                    <div class="gradient-example bg-gradient-to-r from-orange-500 to-yellow-600">
+                        from-orange-500 to-yellow-600
+                    </div>
+                    <p class="text-sm text-gray-600 mt-2">Tema quente e acolhedor</p>
+                </div>
+                
+                <!-- Esquema 5: Roxo/Violeta -->
+                <div class="border rounded-lg p-4">
+                    <h3 class="font-bold text-lg mb-3">Esquema 5: Roxo/Violeta</h3>
+                    <div class="gradient-example bg-gradient-to-r from-purple-400 to-violet-500">
+                        from-purple-400 to-violet-500
+                    </div>
+                    <div class="gradient-example bg-gradient-to-r from-purple-500 to-violet-600">
+                        from-purple-500 to-violet-600
+                    </div>
+                    <p class="text-sm text-gray-600 mt-2">Tema roxo elegante</p>
+                </div>
+                
+                <!-- Esquema 6: Vermelho/Rosa -->
+                <div class="border rounded-lg p-4">
+                    <h3 class="font-bold text-lg mb-3">Esquema 6: Vermelho/Rosa</h3>
+                    <div class="gradient-example bg-gradient-to-r from-red-400 to-pink-500">
+                        from-red-400 to-pink-500
+                    </div>
+                    <div class="gradient-example bg-gradient-to-r from-red-500 to-pink-600">
+                        from-red-500 to-pink-600
+                    </div>
+                    <p class="text-sm text-gray-600 mt-2">Tema vermelho vibrante</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="bg-white rounded-2xl shadow-lg p-8 mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6">🔧 Como Personalizar</h2>
+            
+            <div class="space-y-6">
+                <div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">1. Alterar Cores no HTML</h3>
+                    <p class="text-gray-600 mb-3">Substitua as classes de cor no arquivo <code class="bg-gray-200 px-2 py-1 rounded">index.html</code>:</p>
+                    <div class="bg-gray-100 p-4 rounded-lg font-mono text-sm">
+                        <div class="text-red-600">// Antes (Rosa/Roxo)</div>
+                        <div>class="bg-gradient-to-r from-pink-400 to-purple-500"</div>
+                        <div class="text-green-600 mt-2">// Depois (Azul/Ciano)</div>
+                        <div>class="bg-gradient-to-r from-blue-400 to-cyan-500"</div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">2. Alterar Cores no CSS</h3>
+                    <p class="text-gray-600 mb-3">Modifique as variáveis CSS na tag <code class="bg-gray-200 px-2 py-1 rounded">&lt;style&gt;</code>:</p>
+                    <div class="bg-gray-100 p-4 rounded-lg font-mono text-sm">
+                        <div class="text-red-600">// Antes</div>
+                        <div>.hero-gradient {</div>
+                        <div>&nbsp;&nbsp;background: linear-gradient(135deg, #ff6b6b 0%, #4ecdc4 50%, #45b7d1 100%);</div>
+                        <div>}</div>
+                        <div class="text-green-600 mt-2">// Depois</div>
+                        <div>.hero-gradient {</div>
+                        <div>&nbsp;&nbsp;background: linear-gradient(135deg, #3b82f6 0%, #06b6d4 50%, #0891b2 100%);</div>
+                        <div>}</div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">3. Alterar Cores no JavaScript</h3>
+                    <p class="text-gray-600 mb-3">Modifique o arquivo <code class="bg-gray-200 px-2 py-1 rounded">config.js</code>:</p>
+                    <div class="bg-gray-100 p-4 rounded-lg font-mono text-sm">
+                        <div class="text-red-600">// Antes</div>
+                        <div>primaria: {</div>
+                        <div>&nbsp;&nbsp;inicio: "pink",</div>
+                        <div>&nbsp;&nbsp;fim: "purple"</div>
+                        <div>}</div>
+                        <div class="text-green-600 mt-2">// Depois</div>
+                        <div>primaria: {</div>
+                        <div>&nbsp;&nbsp;inicio: "blue",</div>
+                        <div>&nbsp;&nbsp;fim: "cyan"</div>
+                        <div>}</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="bg-white rounded-2xl shadow-lg p-8">
+            <h2 class="text-2xl font-bold text-gray-800 mb-6">📱 Exemplos de Aplicação</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="border rounded-lg p-4">
+                    <h3 class="font-bold text-lg mb-3">Tema Azul (Profissional)</h3>
+                    <p class="text-gray-600 mb-3">Ideal para clínicas veterinárias e pet shops mais formais:</p>
+                    <ul class="text-sm text-gray-600 space-y-1">
+                        <li>• from-blue-400 to-cyan-500</li>
+                        <li>• from-blue-500 to-cyan-600</li>
+                        <li>• from-indigo-400 to-blue-500</li>
+                    </ul>
+                </div>
+                
+                <div class="border rounded-lg p-4">
+                    <h3 class="font-bold text-lg mb-3">Tema Verde (Natureza)</h3>
+                    <p class="text-gray-600 mb-3">Perfeito para pet shops com foco em produtos naturais:</p>
+                    <ul class="text-sm text-gray-600 space-y-1">
+                        <li>• from-green-400 to-emerald-500</li>
+                        <li>• from-emerald-400 to-teal-500</li>
+                        <li>• from-lime-400 to-green-500</li>
+                    </ul>
+                </div>
+                
+                <div class="border rounded-lg p-4">
+                    <h3 class="font-bold text-lg mb-3">Tema Quente (Acolhedor)</h3>
+                    <p class="text-gray-600 mb-3">Ótimo para criar ambiente familiar e acolhedor:</p>
+                    <ul class="text-sm text-gray-600 space-y-1">
+                        <li>• from-orange-400 to-yellow-500</li>
+                        <li>• from-red-400 to-pink-500</li>
+                        <li>• from-amber-400 to-orange-500</li>
+                    </ul>
+                </div>
+                
+                <div class="border rounded-lg p-4">
+                    <h3 class="text-gray-600 mb-3">Tema Elegante (Premium)</h3>
+                    <p class="text-gray-600 mb-3">Para pet shops de alto padrão e serviços premium:</p>
+                    <ul class="text-sm text-gray-600 space-y-1">
+                        <li>• from-purple-400 to-violet-500</li>
+                        <li>• from-slate-400 to-gray-500</li>
+                        <li>• from-zinc-400 to-neutral-500</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center mt-8">
+            <a href="index.html" class="bg-gradient-to-r from-pink-500 to-purple-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:from-pink-600 hover:to-purple-700 transition-all duration-300 transform hover:scale-105 shadow-lg inline-flex items-center space-x-3">
+                <i class="fas fa-home text-xl"></i>
+                <span>Voltar para a Página Principal</span>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
